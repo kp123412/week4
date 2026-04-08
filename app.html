@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Java Quiz App</title>
+    <style>
+        body { font-family: Arial; background:#f2f2f2; padding:20px; }
+        .container { max-width:900px; margin:auto; background:white; padding:20px; border-radius:10px; box-shadow:0 0 10px gray;}
+        .question { margin-bottom:20px; }
+        pre { background:#272822; color:#fff; padding:10px; border-radius:5px; }
+        button { padding:10px 20px; background:green; color:white; border:none; border-radius:5px; }
+        #result { font-size:20px; margin-top:20px; }
+    </style>
+</head>
+
+<body>
+<div class="container">
+<h2>Meenakshi MCQ Quiz (20 Questions)</h2>
+
+<form id="quizForm">
+
+<!-- 1 -->
+<div class="question">
+<p>1. Order of constructor execution?</p>
+<input type="radio" name="q1" value="a"> Derived → Base<br>
+<input type="radio" name="q1" value="b"> Only Base<br>
+<input type="radio" name="q1" value="c"> Only Derived<br>
+<input type="radio" name="q1" value="d"> Base → Derived<br>
+</div>
+
+<!-- 2 -->
+<div class="question">
+<p>2. super() is used to?</p>
+<input type="radio" name="q2" value="a"> Friend constructor<br>
+<input type="radio" name="q2" value="b"> Parent constructor<br>
+<input type="radio" name="q2" value="c"> Constructor<br>
+<input type="radio" name="q2" value="d"> Declared method<br>
+</div>
+
+<!-- 3 -->
+<div class="question">
+<p>3. Output?</p>
+<pre>
+class Vehicle {
+ public void move() {
+  System.out.println("The vehicle moves");
+ }
+}
+class Car extends Vehicle {
+ public void move() {
+  System.out.println("The car moves");
+ }
+}
+public class Main {
+ public static void main(String[] args) {
+  Vehicle vehicle = new Car();
+  vehicle.move();
+ }
+}
+</pre>
+<input type="radio" name="q3" value="a"> Vehicle<br>
+<input type="radio" name="q3" value="b"> Car<br>
+<input type="radio" name="q3" value="c"> Error<br>
+<input type="radio" name="q3" value="d"> None<br>
+</div>
+
+<!-- 4 -->
+<div class="question">
+<p>4. Which is NOT true about final?</p>
+<input type="radio" name="q4" value="a"> Cannot override<br>
+<input type="radio" name="q4" value="b"> Assigned once<br>
+<input type="radio" name="q4" value="c"> Class can be subclassed<br>
+<input type="radio" name="q4" value="d"> Assigned in constructor<br>
+</div>
+
+<!-- 5 -->
+<div class="question">
+<p>5. Diamond problem occurs in?</p>
+<input type="radio" name="q5" value="a"> Single<br>
+<input type="radio" name="q5" value="b"> Multilevel<br>
+<input type="radio" name="q5" value="c"> Multiple<br>
+<input type="radio" name="q5" value="d"> Hierarchical<br>
+</div>
+
+<!-- 6 -->
+<div class="question">
+<p>6. Members not inherited?</p>
+<input type="radio" name="q6" value="a"> Public<br>
+<input type="radio" name="q6" value="b"> Protected<br>
+<input type="radio" name="q6" value="c"> Private<br>
+<input type="radio" name="q6" value="d"> Default<br>
+</div>
+
+<!-- 7 -->
+<div class="question">
+<p>7. Static methods overridden?</p>
+<input type="radio" name="q7" value="a"> Yes<br>
+<input type="radio" name="q7" value="b"> No<br>
+<input type="radio" name="q7" value="c"> Depends<br>
+<input type="radio" name="q7" value="d"> Modifier based<br>
+</div>
+
+<!-- 8 -->
+<div class="question">
+<p>8. Output?</p>
+<pre>
+public class NptelExample {
+ public static int fun(int n) {
+  if (n == 0) return 1;
+  return n * fun(n - 1);
+ }
+ public static void main(String[] args) {
+  System.out.println(fun(5));
+ }
+}
+</pre>
+<input type="radio" name="q8" value="a"> 5<br>
+<input type="radio" name="q8" value="b"> 24<br>
+<input type="radio" name="q8" value="c"> 120<br>
+<input type="radio" name="q8" value="d"> Error<br>
+</div>
+
+<!-- 9 -->
+<div class="question">
+<p>9. Abstract class rule?</p>
+<input type="radio" name="q9" value="a"> Instantiate<br>
+<input type="radio" name="q9" value="b"> Must have method<br>
+<input type="radio" name="q9" value="c"> Child implements<br>
+<input type="radio" name="q9" value="d"> Can be final<br>
+</div>
+
+<!-- 10 -->
+<div class="question">
+<p>10. Output?</p>
+<pre>
+class superDemoClass {
+ final int a = 20;
+}
+class subDemoClass extends superDemoClass {
+ void subFunc() {
+  a = 40;
+ }
+}
+</pre>
+<input type="radio" name="q10" value="a"> 20<br>
+<input type="radio" name="q10" value="b"> Error<br>
+<input type="radio" name="q10" value="c"> Unknown<br>
+<input type="radio" name="q10" value="d"> 40<br>
+</div>
+
+<!-- 11 -->
+<div class="question">
+<p>11. Default access modifier?</p>
+<input type="radio" name="q11" value="a"> Same package<br>
+<input type="radio" name="q11" value="b"> Private<br>
+<input type="radio" name="q11" value="c"> Public<br>
+<input type="radio" name="q11" value="d"> Protected<br>
+</div>
+
+<!-- 12 -->
+<div class="question">
+<p>12. First constructor called?</p>
+<input type="radio" name="q12" value="a"> Child<br>
+<input type="radio" name="q12" value="b"> Parent<br>
+<input type="radio" name="q12" value="c"> Interface<br>
+<input type="radio" name="q12" value="d"> None<br>
+</div>
+
+<!-- 13 -->
+<div class="question">
+<p>13. Output?</p>
+<pre>
+class Person {
+ int a=1,b=0;
+ Person(){
+  System.out.println(a+b+" Java ");
+ }
+}
+class Employee extends Person{
+ int a=0,b=1;
+ Employee(){
+  System.out.println(""+a+b+" Java ");
+ }
+}
+public class Question{
+ public static void main(String args[]){
+  Person p=new Employee();
+ }
+}
+</pre>
+<input type="radio" name="q13" value="a"> 1 Java 10<br>
+<input type="radio" name="q13" value="b"> 1 Java 0<br>
+<input type="radio" name="q13" value="c"> 1 Java 01<br>
+<input type="radio" name="q13" value="d"> Error<br>
+</div>
+
+<!-- 14 -->
+<div class="question">
+<p>14. Import keyword?</p>
+<input type="radio" name="q14" value="a"> package<br>
+<input type="radio" name="q14" value="b"> include<br>
+<input type="radio" name="q14" value="c"> import<br>
+<input type="radio" name="q14" value="d"> extends<br>
+</div>
+
+<!-- 15 -->
+<div class="question">
+<p>15. Define package?</p>
+<input type="radio" name="q15" value="a"> define<br>
+<input type="radio" name="q15" value="b"> package<br>
+<input type="radio" name="q15" value="c"> import<br>
+<input type="radio" name="q15" value="d"> namespace<br>
+</div>
+
+<!-- 16 -->
+<div class="question">
+<p>16. Import specific class?</p>
+<input type="radio" name="q16" value="a"> package.*<br>
+<input type="radio" name="q16" value="b"> package.ClassName<br>
+<input type="radio" name="q16" value="c"> include<br>
+<input type="radio" name="q16" value="d"> use<br>
+</div>
+
+<!-- 17 -->
+<div class="question">
+<p>17. Output?</p>
+<pre>
+public class Main {
+ public static void main(String args[]){
+  int number = 10;
+  System.out.println(number++ + ++number);
+ }
+}
+</pre>
+<input type="radio" name="q17" value="a"> 21<br>
+<input type="radio" name="q17" value="b"> 22<br>
+<input type="radio" name="q17" value="c"> 23<br>
+<input type="radio" name="q17" value="d"> 24<br>
+</div>
+
+<!-- 18 -->
+<div class="question">
+<p>18. Protected access?</p>
+<input type="radio" name="q18" value="a"> Same class<br>
+<input type="radio" name="q18" value="b"> Same package<br>
+<input type="radio" name="q18" value="c"> Package + subclass<br>
+<input type="radio" name="q18" value="d"> Everywhere<br>
+</div>
+
+<!-- 19 -->
+<div class="question">
+<p>19. No modifier class?</p>
+<input type="radio" name="q19" value="a"> Private<br>
+<input type="radio" name="q19" value="b"> Protected<br>
+<input type="radio" name="q19" value="c"> Same package<br>
+<input type="radio" name="q19" value="d"> Public<br>
+</div>
+
+<!-- 20 -->
+<div class="question">
+<p>20. Most restrictive?</p>
+<input type="radio" name="q20" value="a"> Default<br>
+<input type="radio" name="q20" value="b"> Protected<br>
+<input type="radio" name="q20" value="c"> Private<br>
+<input type="radio" name="q20" value="d"> Public<br>
+</div>
+
+<button type="button" onclick="submitQuiz()">Submit</button>
+
+</form>
+
+<div id="result"></div>
+</div>
+
+<script>
+function submitQuiz(){
+let ans={
+q1:"d",q2:"b",q3:"b",q4:"c",q5:"c",
+q6:"c",q7:"b",q8:"c",q9:"c",q10:"b",
+q11:"a",q12:"b",q13:"c",q14:"c",q15:"b",
+q16:"b",q17:"b",q18:"c",q19:"c",q20:"c"
+};
+let score=0;
+for(let q in ans){
+let val=document.querySelector('input[name="'+q+'"]:checked');
+if(val && val.value===ans[q]) score++;
+}
+document.getElementById("result").innerHTML="Score: "+score+"/20";
+}
+</script>
+
+</body>
+</html>
